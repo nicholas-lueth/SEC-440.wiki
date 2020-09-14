@@ -21,7 +21,7 @@ set nat destination rule 10 inbound-interface eth0
 set nat destination rule 10 protocol tcp
 set nat destination rule 10 translation address 10.0.5.100
 set service dns forwarding listen-address 10.0.5.1
-set service dns forwarding allow from 10.0.5.0/24
+set service dns forwarding allow-from 10.0.5.0/24
 commit
 save
 ```
@@ -48,7 +48,7 @@ set nat destination rule 10 inbound-interface eth0
 set nat destination rule 10 protocol tcp
 set nat destination rule 10 translation address 10.0.5.100
 set service dns forwarding listen-address 10.0.5.1
-set service dns forwarding allow from 10.0.5.0/24
+set service dns forwarding allow-from 10.0.5.0/24
 commit
 save
 ```
@@ -60,3 +60,9 @@ save
     * Gateway: 10.0.5.2
     * DNS Server: 10.0.5.2
   * Hostname: web01-nicholas.lueth
+sudo firewall-cmd --zone=public --permanent --add-port=80/tcp
+sudo firewall-cmd --zone=public --permanent --add-port=22/tcp
+yum install -y httpd
+yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+systemctl restart sshd
+systemctl restart httpd
