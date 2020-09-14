@@ -36,7 +36,7 @@ save
 ## Configuring web01-nicholas.lueth:
 * nmtui
   * Manual address assignment
-  * IP: 10.0.5.100/24
-  * Gateway: 10.0.5.2
-  * DNS Server: 10.0.5.2
+    * IP: 10.0.5.100/24
+    * Gateway: 10.0.5.2
+    * DNS Server: 10.0.5.2
   * Hostname: web01-nicholas.lueth
