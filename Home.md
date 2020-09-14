@@ -8,6 +8,7 @@
 ```
 configure
 del interface ethernet eth0 address dhcp
+set system name-server 10.0.17.2
 set system host-name vyos1-nicholas.lueth
 set interface ethernet eth0 address 10.0.17.22/24
 set interface ethernet eth1 address 10.0.5.2/24
@@ -22,6 +23,8 @@ set nat destination rule 10 protocol tcp
 set nat destination rule 10 translation address 10.0.5.100
 set service dns forwarding listen-address 10.0.5.1
 set service dns forwarding allow-from 10.0.5.0/24
+set service dns forwarding listen-address 10.0.17.22
+set service dns forwarding allow from 10.0.17.0/24
 commit
 save
 ```
