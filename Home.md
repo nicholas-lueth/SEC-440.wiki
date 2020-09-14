@@ -33,7 +33,7 @@ commit
 save
 ```
 
-## Configuring vyos1-nicholas.lueth:
+## Configuring web01-nicholas.lueth:
 * nmtui
   * Manual address assignment
   * IP: 10.0.5.100/24
