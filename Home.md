@@ -5,7 +5,8 @@
   * Interface 1 = LAN
   * Interface 2 = OPT
 
-```configure
+```
+configure
 set system host-name vyos1-nicholas.lueth
 set interface ethernet eth0 address 10.0.17.22/24
 set interface ethernet eth1 address 10.0.5.2/24
@@ -20,7 +21,8 @@ save
   * Interface 1 = LAN
   * Interface 2 = OPT
 
-```configure
+```
+configure
 set system host-name vyos2-nicholas.lueth
 set interface ethernet eth0 address 10.0.17.62/24
 set interface ethernet eth1 address 10.0.5.3/24
