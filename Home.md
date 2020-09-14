@@ -7,6 +7,9 @@
 
 ```
 configure
+del interface ethernet eth0 address dhcp
+del interface ethernet eth1 address dhcp
+del interface ethernet eth2 address dhcp
 set system host-name vyos1-nicholas.lueth
 set interface ethernet eth0 address 10.0.17.22/24
 set interface ethernet eth1 address 10.0.5.2/24
@@ -23,6 +26,9 @@ save
 
 ```
 configure
+del interface ethernet eth0 address dhcp
+del interface ethernet eth1 address dhcp
+del interface ethernet eth2 address dhcp
 set system host-name vyos2-nicholas.lueth
 set interface ethernet eth0 address 10.0.17.62/24
 set interface ethernet eth1 address 10.0.5.3/24
