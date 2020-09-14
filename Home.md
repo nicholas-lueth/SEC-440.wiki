@@ -1,10 +1,30 @@
 # SEC-440-Project-1
-## Configuring vyos1-nicholas.lueth: (Repeat for vyos2-nicholas.lueth)
+## Configuring vyos1-nicholas.lueth:
 * Connect 3 Network Interfaces
   * Interface 0 = WAN
   * Interface 1 = LAN
   * Interface 2 = OPT
+
+```configure
+set system host-name vyos1-nicholas.lueth
+set interface ethernet eth0 address 10.0.17.22/24
+set interface ethernet eth1 address 10.0.5.2/24
+set interface ethernet eth2 address 10.0.6.2/24
+commit
+save
 ```
-configure
-set system host-name v
+
+## Configuring vyos2-nicholas.lueth:
+* Connect 3 Network Interfaces
+  * Interface 0 = WAN
+  * Interface 1 = LAN
+  * Interface 2 = OPT
+
+```configure
+set system host-name vyos2-nicholas.lueth
+set interface ethernet eth0 address 10.0.17.62/24
+set interface ethernet eth1 address 10.0.5.3/24
+set interface ethernet eth2 address 10.0.6.3/24
+commit
+save
 ```
