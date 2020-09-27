@@ -112,7 +112,7 @@ set service dns forwarding allow-from 10.0.5.0/24
 set service dns forwarding allow-from 10.0.6.0/24
 set service dns forwarding system
 
-set protocols static route 0.0.0.0/0 next-hop 10.0.17.3
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 
 set high-availability vrrp group langroup12 interface eth1
 set high-availability vrrp group langroup12 no-preempt
