@@ -18,7 +18,7 @@ set interfaces ethernet eth0 description WAN
 set interfaces ethernet eth1 description LAN
 set interfaces ethernet eth2 description OPT
 
-set nat source rule 10 description “NAT FROM DMZ to WAN”
+set nat source rule 10 description “NAT FROM LAN to WAN”
 set nat source rule 10 outbound-interface eth0
 set nat source rule 10 source address 10.0.5.0/24
 set nat source rule 10 translation address masquerade
@@ -87,7 +87,7 @@ set interfaces ethernet eth0 description WAN
 set interfaces ethernet eth1 description LAN
 set interfaces ethernet eth2 description OPT
 
-set nat source rule 10 description “NAT FROM DMZ to WAN”
+set nat source rule 10 description “NAT FROM LAN to WAN”
 set nat source rule 10 outbound-interface eth0
 set nat source rule 10 source address 10.0.5.0/24
 set nat source rule 10 translation address masquerade
