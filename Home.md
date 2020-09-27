@@ -13,6 +13,9 @@ set system host-name vyos1-nicholas.lueth
 set interface ethernet eth0 address 10.0.17.22/24
 set interface ethernet eth1 address 10.0.5.2/24
 set interface ethernet eth2 address 10.0.6.2/24
+set interface ethernet eth0 description WAN
+set interface ethernet eth1 description LAN
+set interface ethernet eth2 description OPT
 set nat source rule 10 description “NAT FROM DMZ to WAN”
 set nat source rule 10 outbound-interface eth0
 set nat source rule 10 source address 10.0.5.0/24
