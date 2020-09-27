@@ -76,9 +76,10 @@ save
 
 ```
 configure
-del interface ethernet eth0 address dhcp
+set system name-server 10.0.17.2
 set system host-name vyos2-nicholas.lueth
 
+del interface ethernet eth0 address dhcp
 set interfaces ethernet eth0 address 10.0.17.62/24
 set interfaces ethernet eth1 address 10.0.5.3/24
 set interfaces ethernet eth2 address 10.0.6.3/24
