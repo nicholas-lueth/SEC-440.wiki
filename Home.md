@@ -7,40 +7,50 @@
 
 ```
 configure
-del interface ethernet eth0 address dhcp
 set system name-server 10.0.17.2
 set system host-name vyos1-nicholas.lueth
+
+del interface ethernet eth0 address dhcp
 set interface ethernet eth0 address 10.0.17.22/24
 set interface ethernet eth1 address 10.0.5.2/24
 set interface ethernet eth2 address 10.0.6.2/24
 set interface ethernet eth0 description WAN
 set interface ethernet eth1 description LAN
 set interface ethernet eth2 description OPT
+
 set nat source rule 10 description “NAT FROM DMZ to WAN”
 set nat source rule 10 outbound-interface eth0
 set nat source rule 10 source address 10.0.5.0/24
 set nat source rule 10 translation address masquerade
+
 set nat destination rule 10 destination port 80
 set nat destination rule 10 inbound-interface eth0
 set nat destination rule 10 protocol tcp
 set nat destination rule 10 translation address 10.0.5.100
-set service dns forwarding listen-address 10.0.5.1
-set service dns forwarding listen-address 10.0.6.1
-set service dns forwarding listen-address 10.0.17.22
+
+set nat source rule 20 description "NAT from OPT to WAN"
+set nat source rule 20 outbound-interface eth0
+set nat source rule 20 source address 10.0.6.0/24
+set nat source rule 20 translation address masquerade
+
+set service dns forwarding listen-address 10.0.5.2
+set service dns forwarding listen-address 10.0.6.2
 set service dns forwarding allow-from 10.0.5.0/24
 set service dns forwarding allow-from 10.0.6.0/24
-set service dns forwarding allow from 10.0.17.0/24
 set service dns forwarding system
+
 set high-availability vrrp group langroup1 interface eth1
 set high-availability vrrp group langroup1 no-preempt
 set high-availability vrrp group langroup1 priority 255
 set high-availability vrrp group langroup1 virtual-address 10.0.5.1/24
 set high-availability vrrp group langroup1 vrid 1
+
 set high-availability vrrp group optgroup1 interface eth2
 set high-availability vrrp group optgroup1 no-preempt
 set high-availability vrrp group optgroup1 priority 255
 set high-availability vrrp group optgroup1 virtual-address 10.0.6.1/24
 set high-availability vrrp group optgroup1 vrid 2
+
 set high-availability vrrp group wangroup1 interface eth0
 set high-availability vrrp group wangroup1 no-preempt
 set high-availability vrrp group wangroup1 priority 255
