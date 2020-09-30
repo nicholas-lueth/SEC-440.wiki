@@ -150,3 +150,21 @@ yum install -y httpd
 yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
 systemctl restart sshd
 systemctl restart httpd
+vi /etc/ssh/sshd_config
+* PermitRootLogin no
+
+## Configuring xubuntu-lan-nicholas.lueth:
+* nmtui
+  * Manual address assignment
+    * IP: 10.0.5.6/24
+    * Gateway: 10.0.5.1
+    * DNS Server: 10.0.5.1, 10.0.5.2, 10.0.5.3
+  * Hostname: xubuntu-lan-nicholas.lueth
+
+## Configuring xubuntu-wan-nicholas.lueth:
+* nmtui
+  * Manual address assignment
+    * IP: 10.0.5.42/24
+    * Gateway: 10.0.5.1
+    * DNS Server: 10.0.5.2, 10.0.5.82
+  * Hostname: xubuntu-wan-nicholas.lueth
