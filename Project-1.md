@@ -170,3 +170,5 @@ vi /etc/ssh/sshd_config
     * Gateway: 10.0.5.1
     * DNS Server: 10.0.5.2, 10.0.5.82
   * Hostname: xubuntu-wan-nicholas.lueth
+
+## 
