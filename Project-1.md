@@ -172,4 +172,5 @@ vi /etc/ssh/sshd_config
     * DNS Server: 10.0.5.2, 10.0.5.82
   * Hostname: xubuntu-wan-nicholas.lueth
 
-## 
+## Reflection
+From the beginning, I found myself struggling to remember how to properly set up Vyos firewall configurations. After doing a significant amount of google researching and talking with classmates, I was able to finally get a functioning and structured network going. Shortly afterward, I ran into issues with networking everything together. I could ping google from the WAN user for the longest time, only to find out that I had been overthinking what was wrong. I had put a comma instead of a period in the gateway address. My last and final hurdle was finding out how to curl from WAN through the virtual IP to web01. Once again, I over complicated the issue and eventually found out that I had forgotten to reload web01's firewall-cmd with the new port forwarding configurations. If I were to do this again, I would take more care with what I am working on and make sure to double-check everything I do before attempting to move on to the next task.
