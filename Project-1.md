@@ -147,6 +147,7 @@ save
 ```
 sudo firewall-cmd --zone=public --permanent --add-port=80/tcp
 sudo firewall-cmd --zone=public --permanent --add-port=22/tcp
+sudo firewall-cmd --reload
 yum install -y httpd
 yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
 systemctl restart sshd
