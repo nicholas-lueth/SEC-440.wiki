@@ -11,7 +11,7 @@ set system name-server 10.0.17.2
 set system host-name vyos1-nicholas.lueth
 
 del interfaces ethernet eth0 address dhcp
-set interfaces ethernet eth0 address 10.0.17.22/24
+set interfaces ethernet eth0 address 10.0.17.27/24
 set interfaces ethernet eth1 address 10.0.5.2/24
 set interfaces ethernet eth2 address 10.0.6.2/24
 set interfaces ethernet eth0 description WAN
@@ -46,17 +46,17 @@ set service dns forwarding system
 
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 
-set high-availability vrrp group langroup12 interface eth1
-set high-availability vrrp group langroup12 no-preempt
-set high-availability vrrp group langroup12 priority 255
-set high-availability vrrp group langroup12 virtual-address 10.0.5.1/24
-set high-availability vrrp group langroup12 vrid 1
+#set high-availability vrrp group langroup12 interface eth1
+#set high-availability vrrp group langroup12 no-preempt
+#set high-availability vrrp group langroup12 priority 255
+#set high-availability vrrp group langroup12 virtual-address 10.0.5.1/24
+#set high-availability vrrp group langroup12 vrid 1
 
-set high-availability vrrp group optgroup12 interface eth2
-set high-availability vrrp group optgroup12 no-preempt
-set high-availability vrrp group optgroup12 priority 255
-set high-availability vrrp group optgroup12 virtual-address 10.0.6.1/24
-set high-availability vrrp group optgroup12 vrid 2
+#set high-availability vrrp group optgroup12 interface eth2
+#set high-availability vrrp group optgroup12 no-preempt
+#set high-availability vrrp group optgroup12 priority 255
+#set high-availability vrrp group optgroup12 virtual-address 10.0.6.1/24
+#set high-availability vrrp group optgroup12 vrid 2
 
 set high-availability vrrp group wangroup12 interface eth0
 set high-availability vrrp group wangroup12 no-preempt
@@ -80,7 +80,7 @@ set system name-server 10.0.17.2
 set system host-name vyos2-nicholas.lueth
 
 del interface ethernet eth0 address dhcp
-set interfaces ethernet eth0 address 10.0.17.62/24
+set interfaces ethernet eth0 address 10.0.17.67/24
 set interfaces ethernet eth1 address 10.0.5.3/24
 set interfaces ethernet eth2 address 10.0.6.3/24
 set interfaces ethernet eth0 description WAN
@@ -115,17 +115,17 @@ set service dns forwarding system
 
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 
-set high-availability vrrp group langroup12 interface eth1
-set high-availability vrrp group langroup12 no-preempt
-set high-availability vrrp group langroup12 priority 254
-set high-availability vrrp group langroup12 virtual-address 10.0.5.1/24
-set high-availability vrrp group langroup12 vrid 1
+#set high-availability vrrp group langroup12 interface eth1
+#set high-availability vrrp group langroup12 no-preempt
+#set high-availability vrrp group langroup12 priority 254
+#set high-availability vrrp group langroup12 virtual-address 10.0.5.1/24
+#set high-availability vrrp group langroup12 vrid 1
 
-set high-availability vrrp group optgroup12 interface eth2
-set high-availability vrrp group optgroup12 no-preempt
-set high-availability vrrp group optgroup12 priority 254
-set high-availability vrrp group optgroup12 virtual-address 10.0.6.1/24
-set high-availability vrrp group optgroup12 vrid 2
+#set high-availability vrrp group optgroup12 interface eth2
+#set high-availability vrrp group optgroup12 no-preempt
+#set high-availability vrrp group optgroup12 priority 254
+#set high-availability vrrp group optgroup12 virtual-address 10.0.6.1/24
+#set high-availability vrrp group optgroup12 vrid 2
 
 set high-availability vrrp group wangroup12 interface eth0
 set high-availability vrrp group wangroup12 no-preempt
