@@ -62,7 +62,7 @@ set high-availability vrrp group wangroup12 interface eth0
 set high-availability vrrp group wangroup12 no-preempt
 set high-availability vrrp group wangroup12 priority 255
 set high-availability vrrp group wangroup12 virtual-address 10.0.17.82/24
-set high-availability vrrp group wangroup12 vrid 162
+set high-availability vrrp group wangroup12 vrid 167
 
 commit
 save
@@ -131,7 +131,7 @@ set high-availability vrrp group wangroup12 interface eth0
 set high-availability vrrp group wangroup12 no-preempt
 set high-availability vrrp group wangroup12 priority 254
 set high-availability vrrp group wangroup12 virtual-address 10.0.17.82/24
-set high-availability vrrp group wangroup12 vrid 162
+set high-availability vrrp group wangroup12 vrid 167
 
 commit
 save
