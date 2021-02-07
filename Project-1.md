@@ -61,7 +61,7 @@ set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 set high-availability vrrp group wangroup12 interface eth0
 set high-availability vrrp group wangroup12 no-preempt
 set high-availability vrrp group wangroup12 priority 255
-set high-availability vrrp group wangroup12 virtual-address 10.0.17.82/24
+set high-availability vrrp group wangroup12 virtual-address 10.0.17.87/24
 set high-availability vrrp group wangroup12 vrid 167
 
 commit
@@ -130,7 +130,7 @@ set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 set high-availability vrrp group wangroup12 interface eth0
 set high-availability vrrp group wangroup12 no-preempt
 set high-availability vrrp group wangroup12 priority 254
-set high-availability vrrp group wangroup12 virtual-address 10.0.17.82/24
+set high-availability vrrp group wangroup12 virtual-address 10.0.17.87/24
 set high-availability vrrp group wangroup12 vrid 167
 
 commit
