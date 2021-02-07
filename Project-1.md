@@ -46,23 +46,23 @@ set service dns forwarding system
 
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 
-#set high-availability vrrp group langroup12 interface eth1
-#set high-availability vrrp group langroup12 no-preempt
-#set high-availability vrrp group langroup12 priority 255
-#set high-availability vrrp group langroup12 virtual-address 10.0.5.1/24
-#set high-availability vrrp group langroup12 vrid 1
+#set high-availability vrrp group langroup17 interface eth1
+#set high-availability vrrp group langroup17 no-preempt
+#set high-availability vrrp group langroup17 priority 255
+#set high-availability vrrp group langroup17 virtual-address 10.0.5.1/24
+#set high-availability vrrp group langroup17 vrid 1
 
-#set high-availability vrrp group optgroup12 interface eth2
-#set high-availability vrrp group optgroup12 no-preempt
-#set high-availability vrrp group optgroup12 priority 255
-#set high-availability vrrp group optgroup12 virtual-address 10.0.6.1/24
-#set high-availability vrrp group optgroup12 vrid 2
+#set high-availability vrrp group optgroup17 interface eth2
+#set high-availability vrrp group optgroup17 no-preempt
+#set high-availability vrrp group optgroup17 priority 255
+#set high-availability vrrp group optgroup17 virtual-address 10.0.6.1/24
+#set high-availability vrrp group optgroup17 vrid 2
 
-set high-availability vrrp group wangroup12 interface eth0
-set high-availability vrrp group wangroup12 no-preempt
-set high-availability vrrp group wangroup12 priority 255
-set high-availability vrrp group wangroup12 virtual-address 10.0.17.87/24
-set high-availability vrrp group wangroup12 vrid 167
+set high-availability vrrp group wangroup17 interface eth0
+set high-availability vrrp group wangroup17 no-preempt
+set high-availability vrrp group wangroup17 priority 255
+set high-availability vrrp group wangroup17 virtual-address 10.0.17.87/24
+set high-availability vrrp group wangroup17 vrid 167
 
 commit
 save
@@ -115,23 +115,23 @@ set service dns forwarding system
 
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 
-#set high-availability vrrp group langroup12 interface eth1
-#set high-availability vrrp group langroup12 no-preempt
-#set high-availability vrrp group langroup12 priority 254
-#set high-availability vrrp group langroup12 virtual-address 10.0.5.1/24
-#set high-availability vrrp group langroup12 vrid 1
+#set high-availability vrrp group langroup17 interface eth1
+#set high-availability vrrp group langroup17 no-preempt
+#set high-availability vrrp group langroup17 priority 254
+#set high-availability vrrp group langroup17 virtual-address 10.0.5.1/24
+#set high-availability vrrp group langroup17 vrid 1
 
-#set high-availability vrrp group optgroup12 interface eth2
-#set high-availability vrrp group optgroup12 no-preempt
-#set high-availability vrrp group optgroup12 priority 254
-#set high-availability vrrp group optgroup12 virtual-address 10.0.6.1/24
-#set high-availability vrrp group optgroup12 vrid 2
+#set high-availability vrrp group optgroup17 interface eth2
+#set high-availability vrrp group optgroup17 no-preempt
+#set high-availability vrrp group optgroup17 priority 254
+#set high-availability vrrp group optgroup17 virtual-address 10.0.6.1/24
+#set high-availability vrrp group optgroup17 vrid 2
 
-set high-availability vrrp group wangroup12 interface eth0
-set high-availability vrrp group wangroup12 no-preempt
-set high-availability vrrp group wangroup12 priority 254
-set high-availability vrrp group wangroup12 virtual-address 10.0.17.87/24
-set high-availability vrrp group wangroup12 vrid 167
+set high-availability vrrp group wangroup17 interface eth0
+set high-availability vrrp group wangroup17 no-preempt
+set high-availability vrrp group wangroup17 priority 254
+set high-availability vrrp group wangroup17 virtual-address 10.0.17.87/24
+set high-availability vrrp group wangroup17 vrid 167
 
 commit
 save
