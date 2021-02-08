@@ -158,9 +158,9 @@ vi /etc/ssh/sshd_config
 ## Configuring xubuntu-lan-nicholas.lueth:
 * nmtui
   * Manual address assignment
-    * IP: 10.0.17.47/24
-    * Gateway: 10.0.17.2
-    * DNS Server: 10.0.17.2, 10.0.17.87
+    * IP: 10.0.5.6/24
+    * Gateway: 10.0.5.2
+    * DNS Server: 10.0.5.1, 10.0.5.2, 10.0.5.3
   * Hostname: xubuntu-lan-nicholas.lueth
 
 ## Configuring xubuntu-wan-nicholas.lueth:
