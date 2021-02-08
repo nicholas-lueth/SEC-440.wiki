@@ -178,16 +178,8 @@ sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noa
 sudo yum install google-authenticator
 google-authenticator (y, y, y, n, y)
 sudo nano /etc/pam.d/sshd
-- auth required pam_google_authenticator.so nullok
+- auth required pam_google_authenticator.so
 sudo nano /etc/ssh/sshd_config
-- ChallengeResponseAuthentication yes
-sudo systemctl restart sshd.service
-sudo nano /etc/ssh/sshd_config
-- ClientAliveInterval 120
-- ClientAliveCountMax 2
-- AuthenticationMethods publickey,password publickey,keyboard-interactive
-sudo nano /etc/pam.d/sshd
-- #auth       substack     password-auth
 sudo systemctl restart sshd.service
 ```
 
