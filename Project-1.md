@@ -183,6 +183,8 @@ sudo nano /etc/ssh/sshd_config
 - ChallengeResponseAuthentication yes
 sudo systemctl restart sshd.service
 sudo nano /etc/ssh/sshd_config
+- ClientAliveInterval 120
+- ClientAliveCountMax 2
 - AuthenticationMethods publickey,password publickey,keyboard-interactive
 sudo nano /etc/pam.d/sshd
 - #auth       substack     password-auth
