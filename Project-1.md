@@ -176,7 +176,7 @@ vi /etc/ssh/sshd_config
 ```
 sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
 sudo yum install google-authenticator
-google-authenticator
+google-authenticator (y, y, y, n, y)
 sudo nano /etc/pam.d/sshd
 - auth required pam_google_authenticator.so nullok
 sudo nano /etc/ssh/sshd_config
