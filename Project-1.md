@@ -141,8 +141,8 @@ save
 * nmtui
   * Manual address assignment
     * IP: 10.0.5.100/24
-    * Gateway: 10.0.5.2
-    * DNS Server: 10.0.5.2
+    * Gateway: 10.0.5.1
+    * DNS Server: 10.0.5.1, 10.0.5.2, 10.0.5.3
   * Hostname: web01-nicholas.lueth
 ```
 sudo firewall-cmd --zone=public --permanent --add-port=80/tcp
