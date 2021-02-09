@@ -183,7 +183,6 @@ sudo nano /etc/ssh/sshd_config
 - ClientAliveInterval 100
 - ClientAliveCountMax 2
 - AuthenticationMethods keyboard-interactive
-- PermitRootLogin no
 sudo systemctl restart sshd.service
 ```
 
