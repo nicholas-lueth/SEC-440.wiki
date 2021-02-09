@@ -180,6 +180,10 @@ google-authenticator (y, y, y, n, y)
 sudo nano /etc/pam.d/sshd
 - auth required pam_google_authenticator.so
 sudo nano /etc/ssh/sshd_config
+- ClientAliveInterval 100
+- ClientAliveCountMax 2
+- AuthenticationMethods keyboard-interactive
+- PermitRootLogin no
 sudo systemctl restart sshd.service
 ```
 
