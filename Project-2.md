@@ -55,14 +55,12 @@ sudo apt-get install keepalived -y
 ```
 * sudo vi /etc/haproxy/haproxy.cfg
 ```
-frontend www
+frontend http_frontend
      bind 10.0.6.10:80
-     default_backend webapps
-     option forwardfor
-listen stats
-     bind 10.0.6.11:80
-     stats enable
-backend webapps
+     stats uri /haproxy?stats
+     default_backend http_backend
+
+backend http_backend
      balance roundrobin
      server web01-nicholas.lueth 10.0.5.100:80 check
      server web02-nicholas.lueth 10.0.5.101:80 check
@@ -105,14 +103,12 @@ sudo apt-get install keepalived -y
 ```
 * sudo vi /etc/haproxy/haproxy.cfg
 ```
-frontend www
+frontend http_frontend
      bind 10.0.6.10:80
-     default_backend webapps
-     option forwardfor
-listen stats
-     bind 10.0.6.11:80
-     stats enable
-backend webapps
+     stats uri /haproxy?stats
+     default_backend http_backend
+
+backend http_backend
      balance roundrobin
      server web01-nicholas.lueth 10.0.5.100:80 check
      server web02-nicholas.lueth 10.0.5.101:80 check
