@@ -71,7 +71,7 @@ vrrp_instance LB_VIP {
      interface ens160
      state MASTER
      priority 101
-     virtual_router_id 50
+     virtual_router_id 10
      authentication {
           auth_type PASS
           auth_pass Ch@mpl@1n!21
@@ -119,7 +119,7 @@ vrrp_instance LB_VIP {
      interface ens160
      state MASTER
      priority 101
-     virtual_router_id 50
+     virtual_router_id 10
      authentication {
           auth_type PASS
           auth_pass Ch@mpl@1n!21
