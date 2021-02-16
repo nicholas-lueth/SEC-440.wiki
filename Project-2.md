@@ -1,5 +1,5 @@
 # SEC-440-Project-1
-## Configuring vyos1-nicholas.lueth:
+## Setting up NAT for vyos1-nicholas.lueth:
 ```
 configure
 set nat source rule 15 description 'NAT FROM LAN to WAN'
@@ -21,7 +21,7 @@ commit
 save
 ```
 
-## Configuring vyos2-nicholas.lueth:
+## Setting up NAT for vyos2-nicholas.lueth:
 ```
 configure
 set nat source rule 15 description 'NAT FROM LAN to WAN'
