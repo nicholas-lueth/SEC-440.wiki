@@ -3,8 +3,6 @@
 ```
 configure
 set nat source rule 10 outbound-interface eth2
-set nat source rule 10 source address 10.0.5.0/24
-set nat source rule 10 translation address masquerade
 
 set nat destination rule 30 description "From OPT to LAN and HTTP"
 set nat destination rule 30 destination port 80
@@ -19,8 +17,6 @@ save
 ```
 configure
 set nat source rule 10 outbound-interface eth2
-set nat source rule 10 source address 10.0.5.0/24
-set nat source rule 10 translation address masquerade
 
 set nat destination rule 30 description "From OPT to LAN and HTTP"
 set nat destination rule 30 destination port 80
