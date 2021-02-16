@@ -68,6 +68,48 @@ systemctl restart httpd
     * Gateway: 10.0.6.1
     * DNS Server: 10.0.6.1, 8.8.8.8
 * sudo hostname ha1-nicholas.lueth
+```
+sudo apt-get update
+sudo apt-get install haproxy
+sudo apt-get install keepalived
+```
+* sudo vi /etc/haproxy/haproxy.cfg
+```
+frontend www
+     bind 10.0.6.10:80
+     default_backend webapps
+     option forwardfor
+listen stats
+     bind 10.0.6.11:80
+     stats enable
+backend webapps
+     balance roundrobin
+     server web01-nicholas.lueth 10.0.5.100:80 check
+     server web02-nicholas.lueth 10.0.5.101:80 check
+```
+* sudo vi /etc/keepalived/keepalived.conf
+```
+vrrp_instance LB_VIP {
+     interface ens160
+     state MASTER
+     priority 101
+     virtual_router_id 50
+     authentication {
+          auth_type PASS
+          auth_pass Ch@mpl@1n!21
+     }
+     virtual_ipaddress {
+          10.0.6.10
+     }
+     track_script {
+          chk_haproxy
+     }
+}
+```
+```
+systemctl restart haproxy
+systemctl restart keepalived
+```
 
 ## Configuring ha2-nicholas.lueth:
 * sudo vi /etc/netplan/00-installer-config.yaml
@@ -76,6 +118,46 @@ systemctl restart httpd
     * Gateway: 10.0.6.1
     * DNS Server: 10.0.6.1, 8.8.8.8
 * sudo hostname ha2-nicholas.lueth
-
-
+```
+sudo apt-get update
+sudo apt-get install haproxy
+sudo apt-get install keepalived
+```
+* sudo vi /etc/haproxy/haproxy.cfg
+```
+frontend www
+     bind 10.0.6.10:80
+     default_backend webapps
+     option forwardfor
+listen stats
+     bind 10.0.6.11:80
+     stats enable
+backend webapps
+     balance roundrobin
+     server web01-nicholas.lueth 10.0.5.100:80 check
+     server web02-nicholas.lueth 10.0.5.101:80 check
+```
+* sudo vi /etc/keepalived/keepalived.conf
+```
+vrrp_instance LB_VIP {
+     interface ens160
+     state MASTER
+     priority 101
+     virtual_router_id 50
+     authentication {
+          auth_type PASS
+          auth_pass Ch@mpl@1n!21
+     }
+     virtual_ipaddress {
+          10.0.6.10
+     }
+     track_script {
+          chk_haproxy
+     }
+}
+```
+```
+systemctl restart haproxy
+systemctl restart keepalived
+```
 ## Reflection
