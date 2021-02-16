@@ -118,7 +118,7 @@ backend http_backend
 vrrp_instance LB_VIP {
      interface ens160
      state MASTER
-     priority 101
+     priority 100
      virtual_router_id 10
      authentication {
           auth_type PASS
