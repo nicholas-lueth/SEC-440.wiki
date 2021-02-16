@@ -2,11 +2,7 @@
 ## Setting up NAT for vyos1-nicholas.lueth:
 ```
 configure
-set nat destination rule 30 description "From OPT to LAN and HTTP"
-set nat destination rule 30 destination port 80
-set nat destination rule 30 inbound-interface eth0
-set nat destination rule 30 protocol tcp
-set nat destination rule 30 translation address 10.0.6.10
+set nat destination rule 10 translation address 10.0.6.10
 commit
 save
 ```
@@ -14,10 +10,6 @@ save
 ## Setting up NAT for vyos2-nicholas.lueth:
 ```
 configure
-set nat destination rule 30 description "From OPT to LAN and HTTP"
-set nat destination rule 30 destination port 80
-set nat destination rule 30 inbound-interface eth0
-set nat destination rule 30 protocol tcp
 set nat destination rule 30 translation address 10.0.6.10
 commit
 save
