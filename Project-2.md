@@ -2,21 +2,15 @@
 ## Setting up NAT for vyos1-nicholas.lueth:
 ```
 configure
-set nat source rule 15 description 'NAT FROM LAN to WAN'
-set nat source rule 15 outbound-interface 'eth0'
-set nat source rule 15 source address 10.0.5.0/24
-set nat source rule 15 translation address 'masquerade'
-set nat source rule 20 outbound-interface 'eth2'
-set nat source rule 20 source address '10.0.5.0/24'
-set nat source rule 20 translation address 'masquerade'
-set nat source rule 10 outbound-interface 'eth0'
-set nat source rule 10 source address '10.0.6.0/24'
-set nat source rule 10 translation address 'masquerade'
-set nat destination rule 20 description 'OPT-HTTP'
-set nat destination rule 20 destination port 80
-set nat destination rule 20 inbound-interface 'eth0'
-set nat destination rule 20 protocol 'tcp'
-set nat destination rule 20 translation address '10.0.6.10'
+set nat source rule 10 outbound-interface eth2
+set nat source rule 10 source address 10.0.5.0/24
+set nat source rule 10 translation address masquerade
+
+set nat destination rule 30 description "From OPT to LAN and HTTP"
+set nat destination rule 30 destination port 80
+set nat destination rule 30 inbound-interface eth0
+set nat destination rule 30 protocol tcp
+set nat destination rule 30 translation address 10.0.6.10
 commit
 save
 ```
@@ -24,21 +18,15 @@ save
 ## Setting up NAT for vyos2-nicholas.lueth:
 ```
 configure
-set nat source rule 15 description 'NAT FROM LAN to WAN'
-set nat source rule 15 outbound-interface 'eth0'
-set nat source rule 15 source address 10.0.5.0/24
-set nat source rule 15 translation address 'masquerade'
-set nat source rule 20 outbound-interface 'eth2'
-set nat source rule 20 source address '10.0.5.0/24'
-set nat source rule 20 translation address 'masquerade'
-set nat source rule 10 outbound-interface 'eth0'
-set nat source rule 10 source address '10.0.6.0/24'
-set nat source rule 10 translation address 'masquerade'
-set nat destination rule 20 description 'OPT-HTTP'
-set nat destination rule 20 destination port 80
-set nat destination rule 20 inbound-interface 'eth0'
-set nat destination rule 20 protocol 'tcp'
-set nat destination rule 20 translation address '10.0.6.10'
+set nat source rule 10 outbound-interface eth2
+set nat source rule 10 source address 10.0.5.0/24
+set nat source rule 10 translation address masquerade
+
+set nat destination rule 30 description "From OPT to LAN and HTTP"
+set nat destination rule 30 destination port 80
+set nat destination rule 30 inbound-interface eth0
+set nat destination rule 30 protocol tcp
+set nat destination rule 30 translation address 10.0.6.10
 commit
 save
 ```
