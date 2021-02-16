@@ -144,6 +144,8 @@ save
     * Gateway: 10.0.5.1
     * DNS Server: 10.0.5.1, 10.0.5.2, 10.0.5.3
   * Hostname: web01-nicholas.lueth
+vi /etc/ssh/sshd_config
+* PermitRootLogin no
 ```
 sudo firewall-cmd --zone=public --permanent --add-port=80/tcp
 sudo firewall-cmd --zone=public --permanent --add-port=22/tcp
@@ -152,8 +154,6 @@ yum install -y httpd
 systemctl restart sshd
 systemctl restart httpd
 ```
-vi /etc/ssh/sshd_config
-* PermitRootLogin no
 
 ## Configuring xubuntu-lan-nicholas.lueth:
 * nmtui
