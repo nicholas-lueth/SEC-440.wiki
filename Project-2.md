@@ -56,8 +56,8 @@ systemctl restart httpd
 * sudo hostname ha1-nicholas.lueth
 ```
 sudo apt-get update
-sudo apt-get install haproxy
-sudo apt-get install keepalived
+sudo apt-get install haproxy -y
+sudo apt-get install keepalived -y
 ```
 * sudo vi /etc/haproxy/haproxy.cfg
 ```
@@ -106,8 +106,8 @@ systemctl restart keepalived
 * sudo hostname ha2-nicholas.lueth
 ```
 sudo apt-get update
-sudo apt-get install haproxy
-sudo apt-get install keepalived
+sudo apt-get install haproxy -y
+sudo apt-get install keepalived -y
 ```
 * sudo vi /etc/haproxy/haproxy.cfg
 ```
