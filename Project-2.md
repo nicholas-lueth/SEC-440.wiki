@@ -10,7 +10,7 @@ save
 ## Setting up NAT for vyos2-nicholas.lueth:
 ```
 configure
-set nat destination rule 30 translation address 10.0.6.10
+set nat destination rule 10 translation address 10.0.6.10
 commit
 save
 ```
