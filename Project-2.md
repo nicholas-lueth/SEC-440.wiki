@@ -2,6 +2,7 @@
 ## Setting up NAT for vyos1-nicholas.lueth:
 ```
 configure
+set nat source rule 10 description "NAT From LAN to OPT"
 set nat source rule 10 outbound-interface eth2
 
 set nat destination rule 30 description "From OPT to LAN and HTTP"
@@ -16,6 +17,7 @@ save
 ## Setting up NAT for vyos2-nicholas.lueth:
 ```
 configure
+set nat source rule 10 description "NAT From LAN to OPT"
 set nat source rule 10 outbound-interface eth2
 
 set nat destination rule 30 description "From OPT to LAN and HTTP"
