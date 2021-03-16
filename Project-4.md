@@ -2,7 +2,7 @@
 ## Installing mariadb and PHP on Web1 and Web2:
 ```
 yum install mariadb-server mariadb -y
-yum install php php-mysql -y
+yum install php php-mysql php-gd -y
 systemctl start mariadb
 mysql_secure_installation
 systemctl enable mariadb.service
