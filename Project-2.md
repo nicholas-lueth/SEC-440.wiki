@@ -1,4 +1,4 @@
-# SEC-440-Project-1
+# SEC-440-Project-2
 ## Setting up NAT for vyos1-nicholas.lueth:
 ```
 configure
