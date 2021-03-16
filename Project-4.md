@@ -47,12 +47,12 @@ network:
 netplan apply
 apt-get update
 apt-get upgrade
-apt install mariadb-server
-mysql_secure_installation
+apt install mariadb-server -y
+mysql_secure_installation ([enter], y, Ch@mpl@1n!21, Ch@mpl@1n!21, y, y, y, y)
 vi /etc/mysql/mariadb.conf.d/50-server.cnf
 ```
 ```
-
+bind-address = 10.0.5.150
 ```
 
 
