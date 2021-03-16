@@ -106,7 +106,7 @@ network:
   ethernets:
     ens160:
       dhcp4: false
-      addresses: [10.0.5.50/24]
+      addresses: [10.0.5.51/24]
       gateway4: 10.0.5.1
       nameservers:
         addresses: [10.0.5.1, 10.0.5.2, 10.0.5.3]
@@ -123,7 +123,7 @@ vi /etc/mysql/mariadb.conf.d/50-server.cnf
 ```
 ### /etc/mysql/mariadb.conf.d/50-server.cnf
 ```
-bind-address = 10.0.5.50
+bind-address = 10.0.5.51
 ```
 ### /etc/keepalived/keepalived.conf
 ```
@@ -131,11 +131,11 @@ global_defs {
   smtp_server localhost
   smtp_connect_timeout 30
 }
-vrrp_instance u1 {
+vrrp_instance u2 {
   state MASTER
   interface ens160
   virtual_router_id 167
-  priority 250
+  priority 150
   advert_int 1
   authentication {
     auth_type PASS
@@ -174,7 +174,7 @@ network:
   ethernets:
     ens160:
       dhcp4: false
-      addresses: [10.0.5.50/24]
+      addresses: [10.0.5.52/24]
       gateway4: 10.0.5.1
       nameservers:
         addresses: [10.0.5.1, 10.0.5.2, 10.0.5.3]
@@ -191,7 +191,7 @@ vi /etc/mysql/mariadb.conf.d/50-server.cnf
 ```
 ### /etc/mysql/mariadb.conf.d/50-server.cnf
 ```
-bind-address = 10.0.5.50
+bind-address = 10.0.5.52
 ```
 ### /etc/keepalived/keepalived.conf
 ```
@@ -199,11 +199,11 @@ global_defs {
   smtp_server localhost
   smtp_connect_timeout 30
 }
-vrrp_instance u1 {
+vrrp_instance u3 {
   state MASTER
   interface ens160
   virtual_router_id 167
-  priority 250
+  priority 50
   advert_int 1
   authentication {
     auth_type PASS
