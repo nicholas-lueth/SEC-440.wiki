@@ -19,9 +19,9 @@ cd /var/www/html
 cp wp-config-sample.php wp-config.php
 ```
 * vi wp-config.php
-  * Change the DB_NAME(benweb)
-  * DB_USER(ben)
-  * DB_PASSWORD(password)
+  * Change the DB_NAME(nicklueth)
+  * DB_USER(nick)
+  * DB_PASSWORD(Ch@mpl@1n!21)
   * DB_HOST(10.0.5.150)
 
 ## Reflection:
