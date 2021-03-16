@@ -48,16 +48,34 @@ network:
 netplan apply
 apt-get update
 apt-get upgrade
+apt-get install keepalived -y
 apt install mariadb-server -y
 mysql_secure_installation ([enter], y, Ch@mpl@1n!21, Ch@mpl@1n!21, y, y, y, y)
 vi /etc/mysql/mariadb.conf.d/50-server.cnf
 ```
 ### /etc/mysql/mariadb.conf.d/50-server.cnf
 ```
-bind-address = 10.0.5.150
+bind-address = 10.0.5.50
+```
+### /etc/keepalived/keepalived.conf
 ```
 
-
+```
+```
+systemctl restart mysql
+ufw allow mysql
+mysql -u root -p
+```
+### MySql Database:
+```
+CREATE DATABASE web;
+CREATE USER 'nick'@'localhost' IDENTIFIED BY <password>;
+GRANT ALL PRIVILEGES ON benweb.* TO 'ben'@'localhost';
+CREATE USER 'nick'@'10.0.5.100' IDENTIFIED BY <password>;
+GRANT ALL PRIVILEGES ON web.* TO 'nick'@'10.0.5.100';
+FLUSH PRIVILEGES;
+exit;
+```
 ## Configuring u2-nicholas.lueth:
 
 
