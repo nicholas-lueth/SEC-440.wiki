@@ -87,7 +87,7 @@ mysql -u root -p
 ```
 CREATE DATABASE web;
 CREATE USER 'nick'@'localhost' IDENTIFIED BY <password>;
-GRANT ALL PRIVILEGES ON benweb.* TO 'ben'@'localhost';
+GRANT ALL PRIVILEGES ON benweb.* TO 'nick'@'localhost';
 CREATE USER 'nick'@'10.0.5.100' IDENTIFIED BY <password>;
 GRANT ALL PRIVILEGES ON web.* TO 'nick'@'10.0.5.100';
 FLUSH PRIVILEGES;
