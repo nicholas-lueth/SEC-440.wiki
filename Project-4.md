@@ -32,6 +32,7 @@ sudo usermod -aG sudo nick
 sudo -i
 vi /etc/netplan0/00-installer-config.yaml
 ```
+### /etc/netplan0/00-installer-config.yaml
 ```
 network:
   ethernets:
@@ -51,6 +52,7 @@ apt install mariadb-server -y
 mysql_secure_installation ([enter], y, Ch@mpl@1n!21, Ch@mpl@1n!21, y, y, y, y)
 vi /etc/mysql/mariadb.conf.d/50-server.cnf
 ```
+### /etc/mysql/mariadb.conf.d/50-server.cnf
 ```
 bind-address = 10.0.5.150
 ```
