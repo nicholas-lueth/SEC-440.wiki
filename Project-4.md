@@ -11,8 +11,8 @@ systemctl restart httpd.service
 
 ## Installing Wordpress on Web1 and Web2:
 ```
-wget https://wordpress.org/wordpress-5.1.1.tar.gz
-tar -xzf wordpress-5.1.1.tar.gz
+wget https://wordpress.org/latest.tar.gz
+tar -xzf latest.tar.gz
 rsync -avP wordpress/ /var/www/html/
 mkdir /var/www/html/wp-content/uploads
 chown -R apache:apache /var/www/html/*
