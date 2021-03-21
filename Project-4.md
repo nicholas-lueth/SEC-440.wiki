@@ -23,7 +23,7 @@ cp wp-config-sample.php wp-config.php
   * DB_NAME(webdb)
   * DB_USER(nick)
   * DB_PASSWORD(Ch@mpl@1n!21)
-  * DB_HOST(10.0.5.50)
+  * DB_HOST(10.0.5.150)
 
 ## Configuring u1-nicholas.lueth:
 ```
