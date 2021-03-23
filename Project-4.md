@@ -230,4 +230,4 @@ FLUSH PRIVILEGES;
 exit;
 ```
 ## Reflection:
-I spent a significant amount of time trying to figure out why my round robin wasn't working, and eventually through troubleshooting and identifying where the connection broke I found out that I forgot to change the translation address for one of my nat destination rules. After changing the address to the correct one, I was able to finish the lab. 
+Configurations seemed to be going well up until I had to connect the databases to the webservers. It was strange for me because I know how to do it normally without WordPress because I've done it for my capstone, but for whatever reason, I couldn't find the issue that was preventing me from connecting to the databases. Most of what I tried was changing and reverting back configurations, trying to see what might work. This unfortunately never gave me a positive result. 
