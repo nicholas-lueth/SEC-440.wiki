@@ -30,9 +30,9 @@ cp wp-config-sample.php wp-config.php
 sudo adduser nick
 sudo usermod -aG sudo nick
 sudo -i
-vi /etc/netplan0/00-installer-config.yaml
+vi /etc/netplan/00-installer-config.yaml
 ```
-### /etc/netplan0/00-installer-config.yaml
+### /etc/netplan/00-installer-config.yaml
 ```
 network:
   ethernets:
@@ -98,9 +98,9 @@ exit;
 sudo adduser nick
 sudo usermod -aG sudo nick
 sudo -i
-vi /etc/netplan0/00-installer-config.yaml
+vi /etc/netplan/00-installer-config.yaml
 ```
-### /etc/netplan0/00-installer-config.yaml
+### /etc/netplan/00-installer-config.yaml
 ```
 network:
   ethernets:
@@ -166,9 +166,9 @@ exit;
 sudo adduser nick
 sudo usermod -aG sudo nick
 sudo -i
-vi /etc/netplan0/00-installer-config.yaml
+vi /etc/netplan/00-installer-config.yaml
 ```
-### /etc/netplan0/00-installer-config.yaml
+### /etc/netplan/00-installer-config.yaml
 ```
 network:
   ethernets:
