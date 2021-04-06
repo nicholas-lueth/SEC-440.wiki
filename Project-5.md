@@ -35,6 +35,7 @@ network:
 - First, we're going to install the server end with `sudo apt-get install isc-dhcp-server -y`
 - Once you work through the installation, we're going to need to set up the dhcpd.conf file. You'll need to change the values to match your network's configuration. You can view this information on your router or by typing `ip address` in the terminal on our pi-hole system.
 `sudo nano /etc/dhcp/dhcpd.conf` <[EXAMPLE FILE](https://github.com/nicholas-lueth/SEC-440/blob/master/dhcpd.conf)>
+- Once you've done that and you've restarted the service, you'll need to make your default DHCP on your router the address of our newly configured DHCP server.
 - At this point, the DHCP server should be good to go, all you need to do is assign all of the user hosts to use DHCP.
 - Helpful commands
   - `systemctl start isc-dhcp-server.service`
