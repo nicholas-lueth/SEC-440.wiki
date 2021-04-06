@@ -35,11 +35,16 @@ network:
 - First, we're going to install the server end with `sudo apt-get install isc-dhcp-server -y`
 - Once you work through the installation, we're going to need to set up the dhcpd.conf file. You'll need to change the values to match your network's configuration. You can view this information on your router or by typing `ip address` in the terminal on our pi-hole system.
 `sudo nano /etc/dhcp/dhcpd.conf` <[EXAMPLE FILE](https://github.com/nicholas-lueth/SEC-440/blob/master/dhcpd.conf)>
-
+- At this point, the DHCP server should be good to go, all you need to do is assign all of the user hosts to use DHCP.
+- Helpful commands
+  - `systemctl start isc-dhcp-server.service`
+  - `systemctl stop isc-dhcp-server.service`
+  - `systemctl restart isc-dhcp-server.service`
+  - `systemctl status isc-dhcp-server.service`
+  - `dhcp-lease-list`
 
 ## Setting up user VMs
 - This portion is more open-ended than the rest of the project. You can choose any two user systems to test the Pi-Hole on. Since I could get a hold of some windows 10 VMs, I decided I would test this project on my own network, using a Kali VM and my host machines as user PCs.
-
 
 ## Sources:
 https://digimoot.wordpress.com/2020/04/12/freenas-pi-hole-virtual-machine-install/
