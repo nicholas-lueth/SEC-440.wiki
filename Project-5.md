@@ -11,10 +11,18 @@ sudo apt install curl
 - We are going to need to statically set the IP address so other systems can rely on it for DNS without the fear of the IP changing to something else due to DHCP.
 sudo nano /etc/netplan/01-network-manager-all.yaml
 ```
-
+# Let NetworkManager manage all devices on this system
+network:
+  version: 2
+  renderer: NetworkManager
+  ethernets:
+    ens33:
+      dhcp4: False
+      addresses: [192.168.1.39/24]
+      gateway4: 192.168.1.1
+      nameservers:
+        addresses: [8.8.8.8, 8.8.4.4]
 ```
-
-
 
 
 ## Installing Pi-Hole:
