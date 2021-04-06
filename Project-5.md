@@ -26,7 +26,35 @@ network:
 - Then we will apply the netplan with `sudo netplan apply` then reboot.
 
 ## Installing Pi-Hole:
+- Now we're going to install Pi-Hole on the system.
+`sudo curl -sSL https://install.pi-hole.net | bash`
+- Go through the installation wizard and pi-hole should be good to go with a web interface at http://192.168.1.39/admin to help manage the pi-hole. You will also be given a webpage password, remember to write it down so you can access the webpage. (ehvw4Faw)
+- You can then change the password by using the following command `sudo pihole -a -p`
 
-## Setting up user VM
+## Setting up DHCP Server:
+- First, we're going to install the server end with `sudo apt-get install isc-dhcp-server -y`
+- Once you work through the installation, we're going to need to set up the dhcpd.conf file. You'll need to change the values to match your network's configuration. You can view this information on your router or by typing `ip address` in the terminal on our pi-hole system.
+```
+subnet 192.168.1.0 netmask 255.255.255.0 {
+  range 192.168.1.40 192.168.1.80;
+  option routers 192.168.1.1;
+  option domain-name-servers 192.168.1.39, 8.8.8.8, 8.8.4.4;
+}
+```
+
+
+## Setting up user VMs
+- This portion is more open-ended than the rest of the project. You can choose any two user systems to test the Pi-Hole on. Since I could get a hold of some windows 10 VMs, I decided I would test this project on my own network, using a Kali VM and my host machines as user PCs.
+
+
+## Sources:
+https://digimoot.wordpress.com/2020/04/12/freenas-pi-hole-virtual-machine-install/
+https://linuxconfig.org/how-to-configure-static-ip-address-on-ubuntu-18-04-bionic-beaver-linux
+https://docs.pi-hole.net/ftldns/configfile/
+https://www.youtube.com/watch?v=z2q0FYqWaV
+https://vitux.com/how-to-setup-dhcp-server-on-ubuntu/
 
 ## Reflection:
+
+
+
