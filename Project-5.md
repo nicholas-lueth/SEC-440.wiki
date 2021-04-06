@@ -23,7 +23,7 @@ network:
       nameservers:
         addresses: [8.8.8.8, 8.8.4.4]
 ```
-
+- Then we will apply the netplan with `sudo netplan apply` then reboot.
 
 ## Installing Pi-Hole:
 
