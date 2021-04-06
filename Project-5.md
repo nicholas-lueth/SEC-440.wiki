@@ -55,6 +55,4 @@ https://www.youtube.com/watch?v=z2q0FYqWaV
 https://vitux.com/how-to-setup-dhcp-server-on-ubuntu/
 
 ## Reflection:
-
-
-
+The biggest issue I faced was actually recording the service operating effectively, the VM that I put the pi-hole and the DHCP server on ended up messing up the network a little bit and made it hard for me to wrap everything up. I was slowing down the speeds of the rest of the people who live with me who are also working on this project. For the future, I should probably test this very late at night so I don't disturb the rest of my housemates.
