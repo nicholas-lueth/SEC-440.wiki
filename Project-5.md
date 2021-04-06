@@ -34,6 +34,7 @@ network:
 ## Setting up DHCP Server:
 - First, we're going to install the server end with `sudo apt-get install isc-dhcp-server -y`
 - Once you work through the installation, we're going to need to set up the dhcpd.conf file. You'll need to change the values to match your network's configuration. You can view this information on your router or by typing `ip address` in the terminal on our pi-hole system.
+`sudo nano /etc/dhcp/dhcpd.conf`
 ```
 subnet 192.168.1.0 netmask 255.255.255.0 {
   range 192.168.1.40 192.168.1.80;
